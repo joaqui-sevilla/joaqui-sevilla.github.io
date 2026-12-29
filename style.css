@@ -4,7 +4,7 @@
   --border: #e2e2e2;
   --underline: #bcbcbc;
   --bg: #fafafa;
-  --font: "EB Garamond", Garamond, Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font: "Source Sans Pro", "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
